@@ -1,0 +1,31 @@
+{
+  "name": "standx",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx index.ts",
+    "guardian": "tsx guardian.ts",
+    "dev": "tsx index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "StandX 永续合约做市机器人 - 自动化双向挂单系统",
+  "dependencies": {
+    "@noble/curves": "^1.9.7",
+    "@scure/base": "^2.0.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0",
+    "jwt-decode": "^4.0.0",
+    "node-fetch": "^3.3.2",
+    "uuid": "^13.0.0",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
